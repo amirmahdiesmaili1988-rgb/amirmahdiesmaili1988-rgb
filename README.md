@@ -1,285 +1,186 @@
-
 <div align="center">
 
-<!-- ORBITAL 2090 / MAIN INTERFACE -->
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=310&color=0:030712,25:101C3C,55:243B73,80:087EAA,100:00E5FF&text=AMIR%20%2F%2F%202090&fontSize=65&fontColor=E7FAFF&fontAlignY=38&desc=THE%20NEXT%20ERA%20OF%20ENGINEERING&descSize=14&descColor=9CEBFF&descAlignY=59&animation=fadeIn"/>
-
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=15&duration=2600&pause=900&color=72E5FF&center=true&vCenter=true&width=720&lines=ESTABLISHING+QUANTUM+CONNECTION...;WELCOME+TO+THE+YEAR+2090.;ENGINEERING+THE+NEXT+REALITY.;AMIR%3A+CREATIVE+INTELLIGENCE+ONLINE."/>
-
-<br/><br/>
-
-<img src="https://img.shields.io/badge/ERA-2090-07111F?style=for-the-badge&labelColor=07111F&color=49DDF5"/>
-<img src="https://img.shields.io/badge/NETWORK-CONNECTED-07111F?style=for-the-badge&labelColor=07111F&color=49DDF5"/>
-<img src="https://img.shields.io/badge/IDENTITY-AMIR-07111F?style=for-the-badge&labelColor=07111F&color=49DDF5"/>
-
-<br/><br/>
-
-<sub>PERSONAL DIGITAL UNIVERSE · ESTABLISHED IN THE FUTURE</sub>
-
-<br/><br/>
-
-<a href="#about">ABOUT</a>
-&nbsp; ◇ &nbsp;
-<a href="#tech">TECHNOLOGY</a>
-&nbsp; ◇ &nbsp;
-<a href="#stats">INTELLIGENCE</a>
-&nbsp; ◇ &nbsp;
-<a href="#projects">PROJECTS</a>
-&nbsp; ◇ &nbsp;
-<a href="#contact">CONTACT</a>
+<img src="https://capsule-render.vercel.app/api?type=rounded&color=0%3A0b1410%2C45%3A166534%2C100%3A3fb950&height=118&section=header&animation=fadeIn" alt="Open-source profile header" width="100%" />
 
 </div>
 
----
-
-<a id="about"></a>
-
 <div align="center">
 
-<sub>01 / CREW IDENTIFICATION</sub>
+<img src="https://github.com/amirmahdiesmaili1988-rgb" alt="Amirmahdi Esmaili" width="104" />
 
-# WELCOME TO MY UNIVERSE
+<h1>Hi, I’m Amirmahdi Esmaili 👋</h1>
 
-<img width="80%" src="https://capsule-render.vercel.app/api?type=rect&height=2&color=0:07111F,50:49DDF5,100:07111F"/>
+<p><strong>DEVOPS , DEVSECOPS</strong></p>
 
 </div>
 
-```text
-╭──────────────────────────────────────────────╮
-│          ORBITAL IDENTITY SYSTEM             │
-├──────────────────────────────────────────────┤
-│                                              │
-│  NAME          AMIR                          │
-│  OCCUPATION    SOFTWARE ENGINEER             │
-│  LOCATION      DIGITAL UNIVERSE              │
-│  SPECIALTY     SOFTWARE DEVELOPMENT          │
-│  MINDSET       FUTURE-ORIENTED               │
-│  MISSION       BUILD WHAT COMES NEXT         │
-│                                              │
-├──────────────────────────────────────────────┤
-│  STATUS: EXPLORING NEW POSSIBILITIES         │
-╰──────────────────────────────────────────────╯
-```
-
-I'm **Amir**, a software engineer passionate about technology, creative problem-solving and building digital experiences.
-
-I believe the future belongs to people who don't stop exploring.
-
-My mission is to turn ideas into useful software, learn continuously and create things that make a difference.
-
-> The future isn't something we wait for. It's something we build.
-
----
-
-<a id="tech"></a>
-
 <div align="center">
 
-<sub>02 / NEURAL TECHNOLOGY NETWORK</sub>
-
-# TECHNOLOGY SYSTEMS
-
-<br/>
-
-<img src="https://skillicons.dev/icons?i=python,js,ts,react,nodejs,html,css,git,github,linux,vscode&theme=dark&perline=6"/>
-
-<br/><br/>
-
-<img src="https://img.shields.io/badge/DEVELOPMENT-49DDF5?style=flat-square&labelColor=07111F"/>
-<img src="https://img.shields.io/badge/INNOVATION-9A8CFF?style=flat-square&labelColor=07111F"/>
-<img src="https://img.shields.io/badge/ENGINEERING-49DDF5?style=flat-square&labelColor=07111F"/>
+<a href="https://github.com/amirmahdiesmaili1988-rgb?tab=followers"><img src="https://img.shields.io/github/followers/amirmahdiesmaili1988-rgb?style=flat&logo=github&label=Followers&color=3fb950" alt="GitHub followers" /></a>
+<img src="https://komarev.com/ghpvc/?username=amirmahdiesmaili1988-rgb&style=flat&label=Profile%20views&color=3fb950" alt="Profile views" />
+<img src="https://img.shields.io/github/stars/amirmahdiesmaili1988-rgb?affiliations=OWNER&style=flat&logo=github&label=Stars&color=2f81f7" alt="GitHub stars" />
 
 </div>
 
----
+## Contents
+
+- [About](#about)
+- [Tech stack](#tech-stack)
+- [Projects](#featured-projects)
+
+## About me
+
+- 💼 **Working as:** DEVSECOPS ADMIN
+- 📍 **Based in:** IRAN/TEHRAN
+
+## Tech stack
+
+### DevOps & Cloud
+
+<p><img src="https://cdn.simpleicons.org/linux" alt="Linux" width="36" height="36" />
+<img src="https://cdn.simpleicons.org/archlinux" alt="Arch Linux" width="36" height="36" />
+<img src="https://cdn.simpleicons.org/alpinelinux" alt="Alpine Linux" width="36" height="36" />
+<img src="https://cdn.simpleicons.org/docker" alt="Docker" width="36" height="36" />
+<img src="https://cdn.simpleicons.org/kubernetes" alt="Kubernetes" width="36" height="36" /></p>
+
+### Web3 & Security
+
+<p><img src="https://cdn.simpleicons.org/kalilinux" alt="Kali Linux" width="36" height="36" /></p>
+
+### Tools & IDEs
+
+<p><img src="https://cdn.simpleicons.org/git" alt="Git" width="36" height="36" />
+<img src="https://cdn.simpleicons.org/github" alt="GitHub" width="36" height="36" />
+<img src="https://cdn.simpleicons.org/gitlab" alt="GitLab" width="36" height="36" />
+<img src="https://cdn.simpleicons.org/gitkraken" alt="GitKraken" width="36" height="36" /></p>
+
+### Languages
+
+<p><img src="https://cdn.simpleicons.org/html5" alt="HTML5" width="36" height="36" />
+<img src="https://cdn.simpleicons.org/css3" alt="CSS3" width="36" height="36" />
+<img src="https://cdn.simpleicons.org/python" alt="Python" width="36" height="36" />
+<img src="https://cdn.simpleicons.org/go" alt="Go" width="36" height="36" /></p>
+
+### Frontend
+
+<p><img src="https://cdn.simpleicons.org/tailwindcss" alt="Tailwind CSS" width="36" height="36" />
+<img src="https://cdn.simpleicons.org/unocss" alt="UnoCSS" width="36" height="36" />
+<img src="https://cdn.simpleicons.org/vuedotjs" alt="Vue.js" width="36" height="36" />
+<img src="https://cdn.simpleicons.org/nextdotjs" alt="Next.js" width="36" height="36" />
+<img src="https://cdn.simpleicons.org/backbonedotjs" alt="Backbone.js" width="36" height="36" />
+<img src="https://cdn.simpleicons.org/threedotjs" alt="Three.js" width="36" height="36" /></p>
+
+## Featured projects
+
+_No projects added yet._
+
+## Recent activity
 
 <div align="center">
 
-<sub>03 / CORE DIRECTIVES</sub>
-
-# MY OPERATING PRINCIPLES
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=amirmahdiesmaili1988-rgb&bg_color=0b1410&color=f0fdf4&line=3fb950&point=2f81f7&area=true&area_color=3fb950&hide_border=true&hide_title=false&radius=8&custom_title=Recent+activity" alt="amirmahdiesmaili1988-rgb activity graph" width="100%" />
 
 </div>
 
-<table>
-<tr>
-<td width="50%">
-
-### ◈ INTELLIGENCE
-
-Understand before building.
-
-</td>
-<td width="50%">
-
-### ◈ INNOVATION
-
-Explore beyond conventions.
-
-</td>
-</tr>
-<tr>
-<td width="50%">
-
-### ◈ PRECISION
-
-Every detail has a purpose.
-
-</td>
-<td width="50%">
-
-### ◈ EVOLUTION
-
-Never stop improving.
-
-</td>
-</tr>
-</table>
-
----
-
-<a id="stats"></a>
+## Pull request activity
 
 <div align="center">
 
-<sub>04 / QUANTUM TELEMETRY</sub>
-
-# DEVELOPMENT INTELLIGENCE
-
-<img width="100%" src="https://github-readme-stats.vercel.app/api?username=amirmahdiesmaili1988-rgb&show_icons=true&hide_border=true&bg_color=07111F&title_color=49DDF5&text_color=D3E8FF&icon_color=9A8CFF&ring_color=49DDF5"/>
-
-<br/>
-
-<img width="100%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=amirmahdiesmaili1988-rgb&layout=donut&hide_border=true&bg_color=07111F&title_color=49DDF5&text_color=D3E8FF"/>
-
-<br/>
-
-<img width="100%" src="https://streak-stats.demolab.com?user=amirmahdiesmaili1988-rgb&theme=dark&hide_border=true&background=07111F&ring=49DDF5&fire=9A8CFF&currStreakLabel=49DDF5&sideLabels=49DDF5&dates=91A9C8"/>
+<img src="https://github-pr-stats-five.vercel.app/api/github-pr-stats?username=amirmahdiesmaili1988-rgb&mode=user-aggregate&limit=8&theme=default&status=merged" alt="amirmahdiesmaili1988-rgb pull request statistics" />
 
 </div>
 
----
+## Open-source licenses
 
 <div align="center">
 
-<sub>05 / TEMPORAL ACTIVITY</sub>
-
-# DIGITAL TIMELINE
-
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=amirmahdiesmaili1988-rgb&bg_color=07111F&color=49DDF5&line=9A8CFF&point=FFFFFF&area=true&hide_border=true&custom_title=ORBITAL%20DEVELOPMENT%20TIMELINE"/>
+<img src="https://github-licenses-stats.vercel.app/api/top-licenses?username=amirmahdiesmaili1988-rgb&count=6&theme=dark&legend=true" alt="amirmahdiesmaili1988-rgb license statistics" />
 
 </div>
-
----
-
-<a id="projects"></a>
 
 <div align="center">
 
-<sub>06 / PROJECT EXPLORATION</sub>
-
-# THE CREATION LAB
-
-<sub>IDEAS TRANSFORMED INTO DIGITAL REALITY</sub>
+<a href="https://github.com/amirmahdiesmaili1988-rgb?tab=repositories"><img src="https://img.shields.io/badge/VIEW%20ALL%20MY%20PROJECTS-3fb950?style=for-the-badge&logo=github&logoColor=white" alt="View all my projects" /></a>
 
 </div>
 
-<table>
-<tr>
-<td width="50%">
-
-### ◇ MODULE 01
-
-**Software Engineering**
-
-Applications and software solutions.
-
-</td>
-<td width="50%">
-
-### ◇ MODULE 02
-
-**Experimental Technology**
-
-Exploring new technical possibilities.
-
-</td>
-</tr>
-<tr>
-<td width="50%">
-
-### ◇ MODULE 03
-
-**Digital Architecture**
-
-Designing structured systems.
-
-</td>
-<td width="50%">
-
-### ◇ MODULE 04
-
-**Open Source**
-
-Sharing and learning through code.
-
-</td>
-</tr>
-</table>
+## Let’s connect
 
 <div align="center">
 
-<a href="https://github.com/amirmahdiesmaili1988-rgb?tab=repositories">
-
-<img src="https://img.shields.io/badge/ENTER_PROJECT_DATABASE-49DDF5?style=for-the-badge&logo=github&logoColor=07111F"/>
-
-</a>
+<a href="mailto:amirmahdiesmaili1988@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-3fb950?style=flat&logo=gmail&logoColor=white" alt="Email Contact" /></a>
 
 </div>
-
----
-
-<a id="contact"></a>
 
 <div align="center">
 
-<sub>07 / INTERSTELLAR COMMUNICATION</sub>
-
-# ESTABLISH CONNECTION
-
-<a href="https://github.com/amirmahdiesmaili1988-rgb">
-
-<img src="https://img.shields.io/badge/GITHUB-07111F?style=for-the-badge&logo=github&logoColor=49DDF5"/>
-
-</a>
-
-<br/><br/>
-
-<img src="https://komarev.com/ghpvc/?username=amirmahdiesmaili1988-rgb&label=EXPLORERS+CONNECTED&color=49DDF5&style=for-the-badge"/>
-
-<br/><br/>
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=2&color=0:07111F,50:49DDF5,100:07111F"/>
-
-<br/>
-
-```text
-      ┌─────────────────────────────────┐
-      │                                 │
-      │       AMIR // ORBITAL 2090      │
-      │                                 │
-      │       REALITY: EXPANDING        │
-      │       CREATIVITY: ACTIVE        │
-      │       FUTURE: UNDER CONSTRUCTION│
-      │                                 │
-      │       SIGNAL NEVER ENDS.        │
-      │                                 │
-      └─────────────────────────────────┘
-```
-
-<sub>TRANSMISSION COMPLETE · SEE YOU IN THE FUTURE</sub>
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=180&section=footer&color=0:00E5FF,35:087EAA,70:101C3C,100:030712"/>
+<sub>Thanks for visiting my profile.</sub>
 
 </div>
+
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0%3A0b1410%2C45%3A166534%2C100%3A3fb950&height=82&section=footer&animation=fadeIn" alt="Open-source profile footer" width="100%" />
+
+</div>
+
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0%3A0d1117%2C45%3A7f1d1d%2C100%3Aef4444&height=220&section=header&animation=fadeIn&text=Amirmahdi+Esmaili&fontSize=42&fontColor=ffffff&fontAlignY=35&desc=DEVOPS+%2C+DEVSECOPS&descSize=18&descAlignY=58" alt="Profile banner" width="100%" />
+
+</div>
+
+<div align="center">
+
+<img src="https://github.com/amirmahdiesmaili1988-rgb" alt="Amirmahdi Esmaili" width="120" />
+
+<h1>Hi, I’m Amirmahdi Esmaili 👋</h1>
+
+<p><strong>DEVOPS , DEVSECOPS</strong></p>
+
+</div>
+
+<div align="center">
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=21&pause=1200&color=ef4444&width=850&lines=Full-stack+developer%3BOpen-source+enthusiast&center=true&vCenter=true" alt="Animated introduction" />
+
+</div>
+
+<div align="center">
+
+<img src="https://github.com/amirmahdiesmaili1988-rgb" alt="Amirmahdi Esmaili" width="120" />
+
+<h1>Hi, I’m Amirmahdi Esmaili 👋</h1>
+
+<p><strong>DEVOPS , DEVSECOPS</strong></p>
+
+</div>
+
+<div align="center">
+
+<a href="https://github.com/amirmahdiesmaili1988-rgb?tab=followers"><img src="https://img.shields.io/github/followers/amirmahdiesmaili1988-rgb?style=for-the-badge&logo=github&label=Followers&color=3fb950" alt="GitHub followers" /></a>
+<img src="https://komarev.com/ghpvc/?username=amirmahdiesmaili1988-rgb&style=for-the-badge&label=Profile%20views&color=3fb950" alt="Profile views" />
+
+</div>
+
+## Featured projects
+
+_No projects added yet._
+
+## GitHub statistics
+
+<div align="center">
+
+<img src="https://github-stats-extended.vercel.app/api?username=amirmahdiesmaili1988-rgb&show_icons=true&include_all_commits=true&count_private=false&hide_border=true&rank_icon=github&bg_color=0b1410&title_color=3fb950&text_color=f0fdf4&icon_color=2f81f7&border_color=24422f" alt="amirmahdiesmaili1988-rgb GitHub statistics" />
+
+</div>
+
+## Most used languages
+
+<div align="center">
+
+<img src="https://github-stats-extended.vercel.app/api/top-langs?username=amirmahdiesmaili1988-rgb&layout=compact&langs_count=10&hide_border=true&bg_color=0b1410&title_color=3fb950&text_color=f0fdf4&icon_color=2f81f7&border_color=24422f" alt="amirmahdiesmaili1988-rgb top languages" />
+
+</div>
+
+> This card reflects code found in public repositories and is not an absolute measure of proficiency.
