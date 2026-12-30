@@ -1,39 +1,52 @@
 ```html
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=200&color=0:09090f,50:312e81,100:7c3aed&text=AMIR&fontColor=ffffff&fontSize=65&fontAlignY=40&animation=fadeIn" width="100%"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=210&color=0:080b14,45:17152c,100:6541a5&text=AMIR.EXE&fontSize=65&fontColor=e8ddff&fontAlignY=38&desc=SOFTWARE%20ENGINEER%20%2F%2F%20DIGITAL%20CREATOR&descSize=13&descAlignY=60&animation=fadeIn"/>
 
-<h3>✦ SOFTWARE ENGINEER ✦</h3>
+<img src="https://readme-typing-svg.demolab.com?font=Courier+Prime&size=16&duration=2800&pause=900&color=B99AFF&center=true&vCenter=true&width=500&lines=INITIALIZING+AMIR.EXE...;WELCOME+TO+MY+DIGITAL+WORLD;BUILDING+SOMETHING+DIFFERENT." />
 
-<p>
-Building things. Breaking things. Learning things.
-</p>
+<br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=14&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&width=435&lines=Hello+World!;Welcome+to+my+digital+space;Think.+Code.+Create." />
+<img src="https://img.shields.io/badge/STATUS-ONLINE-8B72D9?style=flat-square&labelColor=10101B"/>
+<img src="https://img.shields.io/badge/ROLE-SOFTWARE_ENGINEER-9B83D5?style=flat-square&labelColor=10101B"/>
+<img src="https://img.shields.io/badge/MODE-CREATING-8B72D9?style=flat-square&labelColor=10101B"/>
 
 </div>
 
 ---
 
-<img align="right" width="150" src="https://media.giphy.com/media/L1R1tvI9svkIWwpVYr/giphy.gif"/>
+<table>
+<tr>
+<td width="58%" valign="top">
 
-### `01 / ABOUT ME`
+### `01 — IDENTITY`
+
+**Hey, I'm Amir.**
+
+Software engineer interested in building things, exploring technology and turning ideas into working projects.
 
 ```yaml
-name: Amir
-occupation: Software Engineer
-interests:
-  - Development
-  - Technology
-  - Open Source
-motto: Keep building.
+user: amir
+class: software_engineer
+world: digital
+status: building
+mission: create_something_great
 ```
 
-<br clear="right"/>
+</td>
+<td width="42%" align="center" valign="middle">
+
+<img src="https://media.giphy.com/media/26tn33aiTi1jkl6H6/giphy.gif" width="190"/>
+
+**[ CREATIVE MODE ]**
+
+</td>
+</tr>
+</table>
 
 ---
 
-### `02 / TECHNOLOGIES`
+### `02 — MY DIGITAL TOOLKIT`
 
 <div align="center">
 
@@ -43,13 +56,23 @@ motto: Keep building.
 
 ---
 
-### `03 / GITHUB ACTIVITY`
+### `03 — GITHUB STATISTICS`
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&hide_border=true"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=amirmahdiesmaili1988-rgb&show_icons=true&hide_border=true&bg_color=0D1117&title_color=B99AFF&icon_color=9B83D5&text_color=D8D4E8"/>
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_USERNAME&theme=tokyonight&hide_border=true"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=amirmahdiesmaili1988-rgb&layout=compact&hide_border=true&bg_color=0D1117&title_color=B99AFF&text_color=D8D4E8"/>
+
+</div>
+
+---
+
+### `04 — CONTRIBUTION MAP`
+
+<div align="center">
+
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=amirmahdiesmaili1988-rgb&bg_color=0D1117&color=B99AFF&line=8065C9&point=E5D5FF&hide_border=true&area=true"/>
 
 </div>
 
@@ -57,11 +80,22 @@ motto: Keep building.
 
 <div align="center">
 
-### `SYSTEM STATUS: ONLINE`
+### `END OF TRANSMISSION`
 
-*Thanks for visiting my profile.*
+```text
+╔══════════════════════════════════╗
+║                                  ║
+║       THANKS FOR VISITING        ║
+║                                  ║
+║       KEEP BUILDING.             ║
+║       KEEP EXPLORING.            ║
+║                                  ║
+║       AMIR.EXE [ONLINE]          ║
+║                                  ║
+╚══════════════════════════════════╝
+```
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7c3aed,100:09090f&height=100&section=footer" width="100%"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:6541a5,100:080b14&height=100&section=footer"/>
 
 </div>
 ```
