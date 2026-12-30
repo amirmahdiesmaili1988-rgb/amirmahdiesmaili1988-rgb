@@ -1,22 +1,15 @@
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=300&color=0:000000,35:171717,65:493719,100:C9A34A&text=AMIR&fontSize=100&fontColor=E8D6A3&fontAlignY=42&desc=SOFTWARE%20ENGINEER%20%7C%20DIGITAL%20ARCHITECT&descSize=16&descColor=FFFFFF&descAlignY=62&animation=fadeIn"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=280&color=0:000000,30:001A0B,65:003B20,100:00FF66&text=AMIR%2F%2FVOID&fontSize=64&fontColor=00FF88&fontAlignY=38&desc=BEYOND%20THE%20ORDINARY&descSize=14&descColor=FFFFFF&descAlignY=58&animation=fadeIn"/>
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=16&duration=2200&pause=700&color=00FF88&center=true&vCenter=true&width=700&lines=%3E+ACCESSING+UNKNOWN+SYSTEM...;%3E+IDENTITY+VERIFIED%3A+AMIR;%3E+REALITY+IS+JUST+ANOTHER+INTERFACE;%3E+BUILDING+WHAT+DOES+NOT+EXIST+YET."/>
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=3000&pause=1200&color=D6B86A&center=true&vCenter=true&width=700&lines=ENGINEERING+THE+EXTRAORDINARY.;PRECISION+IN+EVERY+DETAIL.;INNOVATION+IS+MY+LANGUAGE.;WELCOME+TO+MY+DIGITAL+EMPIRE."/>
-
-<br/><br/>
-
-<img src="https://img.shields.io/badge/✦_PRIVATE_COLLECTION-000000?style=for-the-badge&labelColor=000000&color=C9A34A"/>
-<img src="https://img.shields.io/badge/SYSTEM-OPERATIONAL-000000?style=for-the-badge&labelColor=000000&color=C9A34A"/>
-
-<br/><br/>
-
-**SOFTWARE ENGINEER · CREATOR · PROBLEM SOLVER**
-
-<sub>DESIGNED WITH PRECISION. BUILT WITH PURPOSE.</sub>
+<img src="https://img.shields.io/badge/◉_SYSTEM-ONLINE-00FF88?style=flat-square&labelColor=050A07"/>
+<img src="https://img.shields.io/badge/CORE-UNLOCKED-00FF88?style=flat-square&labelColor=050A07"/>
+<img src="https://img.shields.io/badge/PROTOCOL-VOID-00FF88?style=flat-square&labelColor=050A07"/>
 
 </div>
 
@@ -24,143 +17,162 @@
 
 <div align="center">
 
-# ✦ THE DIGITAL SIGNATURE
+<sub>/// TRANSMISSION 001 — IDENTITY DETECTED</sub>
 
-<sub>EST. IN CURIOSITY · BUILT FOR THE FUTURE</sub>
+# WHO IS AMIR?
+
+`NOT JUST ANOTHER DEVELOPER.`
 
 </div>
-
-## Ⅰ — THE PERSON BEHIND THE CODE
 
 ```text
-╭──────────────────────────────────────────────╮
-│                                              │
-│   IDENTITY       AMIR                        │
-│   PROFESSION     SOFTWARE ENGINEER           │
-│   PHILOSOPHY     QUALITY OVER QUANTITY       │
-│   PASSION        TECHNOLOGY & INNOVATION     │
-│   APPROACH       THINK. DESIGN. BUILD.        │
-│   OBJECTIVE      CREATE SOMETHING VALUABLE   │
-│                                              │
-╰──────────────────────────────────────────────╯
+┌───────────────────────────────────────────────┐
+│                                               │
+│  USER          : AMIR                         │
+│  CLASS         : SOFTWARE ENGINEER            │
+│  ENVIRONMENT   : DIGITAL                      │
+│  MINDSET       : CREATE THE IMPOSSIBLE        │
+│  CURRENT STATE : EVOLVING                     │
+│                                               │
+│  ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━  │
+│                                               │
+│  "I DON'T JUST WRITE CODE.                   │
+│   I BUILD NEW POSSIBILITIES."                │
+│                                               │
+└───────────────────────────────────────────────┘
 ```
 
-I am Amir, a software engineer passionate about transforming ideas into meaningful digital experiences.
+I'm Amir, a software engineer interested in building, experimenting and exploring the boundaries of technology.
 
-I believe exceptional engineering is not only about writing code. It is about understanding problems, designing elegant solutions and paying attention to every detail.
-
-- Crafting software with intention.
-- Exploring modern technologies.
-- Building practical digital solutions.
-- Constantly refining my engineering skills.
+My goal is simple: turn complex ideas into elegant digital experiences.
 
 ---
 
-## Ⅱ — THE TECHNOLOGY COLLECTION
-
 <div align="center">
+
+<sub>/// 002 — NEURAL ARCHITECTURE</sub>
+
+# TECHNOLOGY MATRIX
+
+<sub>THE TOOLS BEHIND THE CREATION</sub>
+
+<br/><br/>
 
 <img src="https://skillicons.dev/icons?i=python,js,ts,react,nodejs,html,css,git,github,linux,vscode&theme=dark&perline=6"/>
 
-<br/><br/>
+</div>
 
-<sub>TOOLS ARE INSTRUMENTS. ENGINEERING IS THE ART.</sub>
+---
+
+<div align="center">
+
+<sub>/// 003 — CORE TELEMETRY</sub>
+
+# SYSTEM PERFORMANCE
+
+<img width="100%" src="https://github-readme-stats.vercel.app/api?username=amirmahdiesmaili1988-rgb&show_icons=true&hide_border=true&bg_color=030806&title_color=00FF88&text_color=B8DCC8&icon_color=00FF88&ring_color=00FF88"/>
+
+<img width="100%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=amirmahdiesmaili1988-rgb&layout=compact&hide_border=true&bg_color=030806&title_color=00FF88&text_color=B8DCC8"/>
+
+<img width="100%" src="https://streak-stats.demolab.com?user=amirmahdiesmaili1988-rgb&theme=dark&hide_border=true&background=030806&ring=00FF88&fire=00FF88&currStreakLabel=00FF88&sideLabels=00FF88&dates=638B76"/>
 
 </div>
 
 ---
 
-## Ⅲ — ENGINEERING PERFORMANCE
-
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=amirmahdiesmaili1988-rgb&show_icons=true&hide_border=true&bg_color=080808&title_color=D6B86A&icon_color=D6B86A&text_color=E8E8E8&ring_color=D6B86A"/>
+<sub>/// 004 — DIGITAL FOOTPRINT</sub>
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=amirmahdiesmaili1988-rgb&layout=compact&hide_border=true&bg_color=080808&title_color=D6B86A&text_color=E8E8E8"/>
+# ACTIVITY SCANNER
 
-<br/><br/>
-
-<img width="75%" src="https://streak-stats.demolab.com?user=amirmahdiesmaili1988-rgb&theme=dark&hide_border=true&background=080808&ring=D6B86A&fire=D6B86A&currStreakLabel=D6B86A&sideLabels=D6B86A&dates=999999"/>
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=amirmahdiesmaili1988-rgb&bg_color=030806&color=00FF88&line=00FF88&point=FFFFFF&area=true&hide_border=true&custom_title=SIGNAL%20ACTIVITY"/>
 
 </div>
 
 ---
 
-## Ⅳ — THE CONTRIBUTION GALLERY
-
 <div align="center">
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=amirmahdiesmaili1988-rgb&bg_color=080808&color=D6B86A&line=C9A34A&point=FFFFFF&area=true&hide_border=true&custom_title=THE%20ENGINEERING%20JOURNEY"/>
+<sub>/// 005 — PROJECT DATABASE</sub>
+
+# SELECTED EXPERIMENTS
 
 </div>
 
----
+<table>
+<tr>
+<td width="50%">
 
-## Ⅴ — SELECTED WORKS
+**01 / SOFTWARE**
+
+Building digital solutions.
+
+`STATUS: EXPLORING`
+
+</td>
+<td width="50%">
+
+**02 / INNOVATION**
+
+Turning ideas into reality.
+
+`STATUS: ACTIVE`
+
+</td>
+</tr>
+<tr>
+<td width="50%">
+
+**03 / OPEN SOURCE**
+
+Learning and collaborating.
+
+`STATUS: EVOLVING`
+
+</td>
+<td width="50%">
+
+**04 / RESEARCH**
+
+Exploring new technologies.
+
+`STATUS: ONGOING`
+
+</td>
+</tr>
+</table>
+
+---
 
 <div align="center">
 
-<sub>A COLLECTION OF IDEAS, EXPERIMENTS AND ENGINEERING.</sub>
+<sub>/// 006 — CONNECTION ESTABLISHED</sub>
 
-</div>
-
-| COLLECTION | DESCRIPTION |
-|:---|:---|
-| SOFTWARE | Applications and development experiments |
-| TECHNOLOGY | Exploring modern tools and frameworks |
-| OPEN SOURCE | Learning through collaboration |
-| INNOVATION | Turning concepts into working solutions |
-
----
-
-## Ⅵ — THE PRINCIPLES
-
-<div align="center">
-
-| PRINCIPLE | STANDARD |
-|:---:|:---|
-| PRECISION | Every detail matters |
-| CREATIVITY | Think beyond convention |
-| QUALITY | Build with intention |
-| GROWTH | Never stop learning |
-| INNOVATION | Make ideas real |
-
-</div>
-
----
-
-## Ⅶ — DIGITAL PRESENCE
-
-<div align="center">
+# FIND THE SIGNAL
 
 <a href="https://github.com/amirmahdiesmaili1988-rgb">
-<img src="https://img.shields.io/badge/GITHUB-000000?style=for-the-badge&logo=github&logoColor=D6B86A"/>
+<img src="https://img.shields.io/badge/GITHUB-00FF88?style=for-the-badge&logo=github&logoColor=000000"/>
 </a>
 
 <br/><br/>
 
-<img src="https://komarev.com/ghpvc/?username=amirmahdiesmaili1988-rgb&label=VISITORS&color=C9A34A&style=for-the-badge"/>
-
-</div>
-
----
-
-<div align="center">
-
-<br/>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:171717,50:493719,100:C9A34A&height=2&section=header" width="85%"/>
-
-<br/>
-
-### AMIR // SIGNATURE
-
-**EXCELLENCE IS NOT AN ACCIDENT.**
-
-<sub>IT IS THE RESULT OF INTENTION, PRECISION AND CONSISTENCY.</sub>
+<img src="https://komarev.com/ghpvc/?username=amirmahdiesmaili1988-rgb&label=SIGNAL+DETECTED&color=00FF88&style=flat-square"/>
 
 <br/><br/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=180&section=footer&color=0:C9A34A,45:493719,100:000000"/>
+```text
+╔══════════════════════════════════════════╗
+║                                          ║
+║    REALITY.EXE       [ RUNNING ]         ║
+║    CREATIVITY        [ UNLIMITED ]       ║
+║    LIMITS            [ REDEFINED ]       ║
+║                                          ║
+║       END OF TRANSMISSION // AMIR        ║
+║                                          ║
+╚══════════════════════════════════════════╝
+```
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:00FF66,50:003B20,100:000000&height=150&section=footer"/>
 
 </div>
