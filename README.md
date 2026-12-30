@@ -1,112 +1,94 @@
 
 <div align="center">
 
-<!-- ========================================= -->
-<!-- AMIR // VOID — BLACKBOX EDITION -->
-<!-- ========================================= -->
+<!-- ORBITAL 2090 / MAIN INTERFACE -->
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=300&color=0:000000,20:001008,45:002D18,75:00552D,100:00FF88&text=AMIR%20%2F%2F%20VOID&fontSize=62&fontColor=00FF88&fontAlignY=38&desc=AN%20INTERFACE%20BEYOND%20REALITY&descSize=13&descColor=C7FFE0&descAlignY=58&animation=fadeIn"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=310&color=0:030712,25:101C3C,55:243B73,80:087EAA,100:00E5FF&text=AMIR%20%2F%2F%202090&fontSize=65&fontColor=E7FAFF&fontAlignY=38&desc=THE%20NEXT%20ERA%20OF%20ENGINEERING&descSize=14&descColor=9CEBFF&descAlignY=59&animation=fadeIn"/>
 
-<br/>
-
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=15&duration=2200&pause=800&color=00FF88&center=true&vCenter=true&width=720&lines=%3E+INITIALIZING+BLACKBOX...;%3E+IDENTITY%3A+AMIR;%3E+SYSTEM+INTEGRITY%3A+100%25;%3E+THINK+BEYOND+THE+INTERFACE;%3E+BUILD+THE+UNSEEN."/>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=15&duration=2600&pause=900&color=72E5FF&center=true&vCenter=true&width=720&lines=ESTABLISHING+QUANTUM+CONNECTION...;WELCOME+TO+THE+YEAR+2090.;ENGINEERING+THE+NEXT+REALITY.;AMIR%3A+CREATIVE+INTELLIGENCE+ONLINE."/>
 
 <br/><br/>
 
-<img src="https://img.shields.io/badge/SYSTEM-ONLINE-00FF88?style=for-the-badge&labelColor=020805"/>
-<img src="https://img.shields.io/badge/IDENTITY-VERIFIED-00FF88?style=for-the-badge&labelColor=020805"/>
-<img src="https://img.shields.io/badge/MODE-BLACKBOX-00FF88?style=for-the-badge&labelColor=020805"/>
+<img src="https://img.shields.io/badge/ERA-2090-07111F?style=for-the-badge&labelColor=07111F&color=49DDF5"/>
+<img src="https://img.shields.io/badge/NETWORK-CONNECTED-07111F?style=for-the-badge&labelColor=07111F&color=49DDF5"/>
+<img src="https://img.shields.io/badge/IDENTITY-AMIR-07111F?style=for-the-badge&labelColor=07111F&color=49DDF5"/>
 
 <br/><br/>
 
-<sub>SOFTWARE ENGINEERING · DIGITAL CREATION · CONTINUOUS EVOLUTION</sub>
+<sub>PERSONAL DIGITAL UNIVERSE · ESTABLISHED IN THE FUTURE</sub>
 
 <br/><br/>
 
-<a href="#identity">IDENTITY</a>
-&nbsp; ◈ &nbsp;
-<a href="#architecture">ARCHITECTURE</a>
-&nbsp; ◈ &nbsp;
-<a href="#telemetry">TELEMETRY</a>
-&nbsp; ◈ &nbsp;
+<a href="#about">ABOUT</a>
+&nbsp; ◇ &nbsp;
+<a href="#tech">TECHNOLOGY</a>
+&nbsp; ◇ &nbsp;
+<a href="#stats">INTELLIGENCE</a>
+&nbsp; ◇ &nbsp;
 <a href="#projects">PROJECTS</a>
-&nbsp; ◈ &nbsp;
-<a href="#connect">CONNECT</a>
+&nbsp; ◇ &nbsp;
+<a href="#contact">CONTACT</a>
 
 </div>
 
 ---
 
-<a id="identity"></a>
+<a id="about"></a>
 
 <div align="center">
 
-<sub>01 / IDENTITY PROTOCOL</sub>
+<sub>01 / CREW IDENTIFICATION</sub>
 
-# THE HUMAN BEHIND THE MACHINE
+# WELCOME TO MY UNIVERSE
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=3&color=0:003B20,50:00FF88,100:003B20"/>
+<img width="80%" src="https://capsule-render.vercel.app/api?type=rect&height=2&color=0:07111F,50:49DDF5,100:07111F"/>
 
 </div>
 
 ```text
-╭──────────────────────────────────────────────────────╮
-│                                                      │
-│   ACCESS LEVEL      : DEVELOPER                      │
-│   DESIGNATION       : AMIR                            │
-│   PROFESSION        : SOFTWARE ENGINEER              │
-│   OPERATING MODE    : CREATIVE                        │
-│   ENVIRONMENT       : DIGITAL                         │
-│   CORE DIRECTIVE    : BUILD SOMETHING MEANINGFUL      │
-│                                                      │
-│   ────────────────────────────────────────────────   │
-│                                                      │
-│   THINK DEEPLY.                                      │
-│   BUILD FEARLESSLY.                                  │
-│   IMPROVE CONSTANTLY.                                │
-│                                                      │
-╰──────────────────────────────────────────────────────╯
+╭──────────────────────────────────────────────╮
+│          ORBITAL IDENTITY SYSTEM             │
+├──────────────────────────────────────────────┤
+│                                              │
+│  NAME          AMIR                          │
+│  OCCUPATION    SOFTWARE ENGINEER             │
+│  LOCATION      DIGITAL UNIVERSE              │
+│  SPECIALTY     SOFTWARE DEVELOPMENT          │
+│  MINDSET       FUTURE-ORIENTED               │
+│  MISSION       BUILD WHAT COMES NEXT         │
+│                                              │
+├──────────────────────────────────────────────┤
+│  STATUS: EXPLORING NEW POSSIBILITIES         │
+╰──────────────────────────────────────────────╯
 ```
 
-I'm **Amir**, a software engineer fascinated by technology, problem-solving and the art of creating digital experiences.
+I'm **Amir**, a software engineer passionate about technology, creative problem-solving and building digital experiences.
 
-I enjoy exploring ideas, experimenting with code and transforming complicated concepts into practical solutions.
+I believe the future belongs to people who don't stop exploring.
 
-My philosophy:
+My mission is to turn ideas into useful software, learn continuously and create things that make a difference.
 
-> Don't just follow the technology. Understand it. Experiment with it. Create with it.
-
-<div align="center">
-
-<img src="https://img.shields.io/badge/01-THINK-020805?style=flat-square&labelColor=00FF88"/>
-<img src="https://img.shields.io/badge/02-ENGINEER-020805?style=flat-square&labelColor=00FF88"/>
-<img src="https://img.shields.io/badge/03-CREATE-020805?style=flat-square&labelColor=00FF88"/>
-<img src="https://img.shields.io/badge/04-EVOLVE-020805?style=flat-square&labelColor=00FF88"/>
-
-</div>
+> The future isn't something we wait for. It's something we build.
 
 ---
 
-<a id="architecture"></a>
+<a id="tech"></a>
 
 <div align="center">
 
-<sub>02 / TECHNICAL ARCHITECTURE</sub>
+<sub>02 / NEURAL TECHNOLOGY NETWORK</sub>
 
-# THE TECHNOLOGY CORE
+# TECHNOLOGY SYSTEMS
 
-<sub>TOOLS · LANGUAGES · ENVIRONMENTS</sub>
-
-<br/><br/>
+<br/>
 
 <img src="https://skillicons.dev/icons?i=python,js,ts,react,nodejs,html,css,git,github,linux,vscode&theme=dark&perline=6"/>
 
 <br/><br/>
 
-<img src="https://img.shields.io/badge/LANGUAGE-PYTHON-020805?style=flat-square&logo=python&logoColor=00FF88"/>
-<img src="https://img.shields.io/badge/WEB-JAVASCRIPT-020805?style=flat-square&logo=javascript&logoColor=00FF88"/>
-<img src="https://img.shields.io/badge/FRAMEWORK-REACT-020805?style=flat-square&logo=react&logoColor=00FF88"/>
-<img src="https://img.shields.io/badge/ENVIRONMENT-LINUX-020805?style=flat-square&logo=linux&logoColor=00FF88"/>
+<img src="https://img.shields.io/badge/DEVELOPMENT-49DDF5?style=flat-square&labelColor=07111F"/>
+<img src="https://img.shields.io/badge/INNOVATION-9A8CFF?style=flat-square&labelColor=07111F"/>
+<img src="https://img.shields.io/badge/ENGINEERING-49DDF5?style=flat-square&labelColor=07111F"/>
 
 </div>
 
@@ -114,42 +96,42 @@ My philosophy:
 
 <div align="center">
 
-<sub>03 / DEVELOPMENT PHILOSOPHY</sub>
+<sub>03 / CORE DIRECTIVES</sub>
 
-# THE ENGINEERING MINDSET
+# MY OPERATING PRINCIPLES
 
 </div>
 
 <table>
 <tr>
-<td width="50%" valign="top">
+<td width="50%">
 
-### ◈ PRECISION
+### ◈ INTELLIGENCE
 
-Clean thinking. Thoughtful architecture. Attention to detail.
+Understand before building.
 
 </td>
-<td width="50%" valign="top">
+<td width="50%">
 
-### ◈ CREATIVITY
+### ◈ INNOVATION
 
-Explore unconventional ideas. Find better solutions.
+Explore beyond conventions.
 
 </td>
 </tr>
 <tr>
-<td width="50%" valign="top">
+<td width="50%">
 
-### ◈ CURIOSITY
+### ◈ PRECISION
 
-Understand how things work. Keep experimenting.
+Every detail has a purpose.
 
 </td>
-<td width="50%" valign="top">
+<td width="50%">
 
 ### ◈ EVOLUTION
 
-Learn continuously. Improve every iteration.
+Never stop improving.
 
 </td>
 </tr>
@@ -157,31 +139,35 @@ Learn continuously. Improve every iteration.
 
 ---
 
-<a id="telemetry"></a>
+<a id="stats"></a>
 
 <div align="center">
 
-<sub>04 / LIVE SYSTEM TELEMETRY</sub>
+<sub>04 / QUANTUM TELEMETRY</sub>
 
-# GITHUB INTELLIGENCE
+# DEVELOPMENT INTELLIGENCE
 
-<sub>PUBLIC REPOSITORIES · LANGUAGE DISTRIBUTION · CONTRIBUTIONS</sub>
-
-<br/><br/>
-
-<img width="100%" src="https://github-readme-stats.vercel.app/api?username=amirmahdiesmaili1988-rgb&show_icons=true&hide_border=true&bg_color=020805&title_color=00FF88&text_color=B9E8CE&icon_color=00FF88&ring_color=00FF88&include_all_commits=true"/>
+<img width="100%" src="https://github-readme-stats.vercel.app/api?username=amirmahdiesmaili1988-rgb&show_icons=true&hide_border=true&bg_color=07111F&title_color=49DDF5&text_color=D3E8FF&icon_color=9A8CFF&ring_color=49DDF5"/>
 
 <br/>
 
-<img width="100%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=amirmahdiesmaili1988-rgb&layout=donut&hide_border=true&bg_color=020805&title_color=00FF88&text_color=B9E8CE"/>
+<img width="100%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=amirmahdiesmaili1988-rgb&layout=donut&hide_border=true&bg_color=07111F&title_color=49DDF5&text_color=D3E8FF"/>
 
 <br/>
 
-<img width="100%" src="https://streak-stats.demolab.com?user=amirmahdiesmaili1988-rgb&theme=dark&hide_border=true&background=020805&ring=00FF88&fire=00FF88&currStreakLabel=00FF88&sideLabels=00FF88&dates=6C9D80"/>
+<img width="100%" src="https://streak-stats.demolab.com?user=amirmahdiesmaili1988-rgb&theme=dark&hide_border=true&background=07111F&ring=49DDF5&fire=9A8CFF&currStreakLabel=49DDF5&sideLabels=49DDF5&dates=91A9C8"/>
 
-<br/>
+</div>
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=amirmahdiesmaili1988-rgb&bg_color=020805&color=00FF88&line=00FF88&point=FFFFFF&area=true&hide_border=true&custom_title=THE%20CONTRIBUTION%20SIGNAL"/>
+---
+
+<div align="center">
+
+<sub>05 / TEMPORAL ACTIVITY</sub>
+
+# DIGITAL TIMELINE
+
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=amirmahdiesmaili1988-rgb&bg_color=07111F&color=49DDF5&line=9A8CFF&point=FFFFFF&area=true&hide_border=true&custom_title=ORBITAL%20DEVELOPMENT%20TIMELINE"/>
 
 </div>
 
@@ -191,73 +177,52 @@ Learn continuously. Improve every iteration.
 
 <div align="center">
 
-<sub>05 / PROJECT INTELLIGENCE</sub>
+<sub>06 / PROJECT EXPLORATION</sub>
 
-# THE PROJECT VAULT
+# THE CREATION LAB
 
-<sub>REAL WORK. REAL IDEAS. REAL EXPERIMENTS.</sub>
+<sub>IDEAS TRANSFORMED INTO DIGITAL REALITY</sub>
 
 </div>
 
-<!--
-Replace the example links below with your actual repository names.
-Do not present imaginary projects as completed work.
--->
-
 <table>
 <tr>
-<td width="50%" valign="top">
+<td width="50%">
 
-### ◈ PROJECT 001
+### ◇ MODULE 01
 
-**Your featured project**
+**Software Engineering**
 
-A place for your best software creation.
-
-`CATEGORY / SOFTWARE`
-
-`STATUS / ADD YOUR PROJECT`
+Applications and software solutions.
 
 </td>
-<td width="50%" valign="top">
+<td width="50%">
 
-### ◈ PROJECT 002
+### ◇ MODULE 02
 
-**Your next experiment**
+**Experimental Technology**
 
-Showcase another application or technical experiment.
-
-`CATEGORY / EXPERIMENT`
-
-`STATUS / ADD YOUR PROJECT`
+Exploring new technical possibilities.
 
 </td>
 </tr>
 <tr>
-<td width="50%" valign="top">
+<td width="50%">
 
-### ◈ PROJECT 003
+### ◇ MODULE 03
 
-**Your open-source work**
+**Digital Architecture**
 
-Highlight something you want others to explore.
-
-`CATEGORY / OPEN SOURCE`
-
-`STATUS / ADD YOUR PROJECT`
+Designing structured systems.
 
 </td>
-<td width="50%" valign="top">
+<td width="50%">
 
-### ◈ PROJECT 004
+### ◇ MODULE 04
 
-**Your personal creation**
+**Open Source**
 
-Show something that represents your engineering style.
-
-`CATEGORY / PERSONAL`
-
-`STATUS / ADD YOUR PROJECT`
+Sharing and learning through code.
 
 </td>
 </tr>
@@ -267,7 +232,7 @@ Show something that represents your engineering style.
 
 <a href="https://github.com/amirmahdiesmaili1988-rgb?tab=repositories">
 
-<img src="https://img.shields.io/badge/EXPLORE_ALL_REPOSITORIES-00FF88?style=for-the-badge&logo=github&logoColor=020805"/>
+<img src="https://img.shields.io/badge/ENTER_PROJECT_DATABASE-49DDF5?style=for-the-badge&logo=github&logoColor=07111F"/>
 
 </a>
 
@@ -275,57 +240,46 @@ Show something that represents your engineering style.
 
 ---
 
+<a id="contact"></a>
+
 <div align="center">
 
-<sub>06 / THE DIGITAL NETWORK</sub>
+<sub>07 / INTERSTELLAR COMMUNICATION</sub>
 
-# CONNECT TO THE SIGNAL
-
-<br/>
+# ESTABLISH CONNECTION
 
 <a href="https://github.com/amirmahdiesmaili1988-rgb">
 
-<img src="https://img.shields.io/badge/GITHUB-020805?style=for-the-badge&logo=github&logoColor=00FF88"/>
+<img src="https://img.shields.io/badge/GITHUB-07111F?style=for-the-badge&logo=github&logoColor=49DDF5"/>
 
 </a>
 
 <br/><br/>
 
-<img src="https://komarev.com/ghpvc/?username=amirmahdiesmaili1988-rgb&label=VISITORS&color=00FF88&style=for-the-badge"/>
+<img src="https://komarev.com/ghpvc/?username=amirmahdiesmaili1988-rgb&label=EXPLORERS+CONNECTED&color=49DDF5&style=for-the-badge"/>
 
-</div>
+<br/><br/>
 
----
-
-<div align="center">
-
-<sub>07 / FINAL TRANSMISSION</sub>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=2&color=0:07111F,50:49DDF5,100:07111F"/>
 
 <br/>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=2&color=0:003B20,50:00FF88,100:003B20"/>
-
-<br/><br/>
-
 ```text
-  █████╗ ███╗   ███╗██╗██████╗
- ██╔══██╗████╗ ████║██║██╔══██╗
- ███████║██╔████╔██║██║██████╔╝
- ██╔══██║██║╚██╔╝██║██║██╔══██╗
- ██║  ██║██║ ╚═╝ ██║██║██║  ██║
- ╚═╝  ╚═╝╚═╝     ╚═╝╚═╝╚═╝  ╚═╝
-
-       SYSTEM : AMIR // VOID
-       STATUS : STILL BUILDING
-       SIGNAL : NEVER LOST
+      ┌─────────────────────────────────┐
+      │                                 │
+      │       AMIR // ORBITAL 2090      │
+      │                                 │
+      │       REALITY: EXPANDING        │
+      │       CREATIVITY: ACTIVE        │
+      │       FUTURE: UNDER CONSTRUCTION│
+      │                                 │
+      │       SIGNAL NEVER ENDS.        │
+      │                                 │
+      └─────────────────────────────────┘
 ```
 
-### THE END IS JUST ANOTHER BEGINNING.
+<sub>TRANSMISSION COMPLETE · SEE YOU IN THE FUTURE</sub>
 
-<sub>ENGINEERED WITH CURIOSITY · POWERED BY IMAGINATION</sub>
-
-<br/><br/>
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=180&section=footer&color=0:00FF88,40:003B20,75:001008,100:000000"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=180&section=footer&color=0:00E5FF,35:087EAA,70:101C3C,100:030712"/>
 
 </div>
